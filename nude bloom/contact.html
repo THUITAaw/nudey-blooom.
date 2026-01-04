@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nude Bloom | Contact</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Nude Bloom</a>
+      <ul class="nav-links">
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input id="name" type="text" required>
+      <small id="nameError"></small>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" required>
+      <small id="emailError"></small>
+
+      <label for="message">Message</label>
+      <textarea id="message" required></textarea>
+      <small id="messageError"></small>
+
+      <button type="submit" class="btn">Send</button>
+      <p id="formSuccess" hidden>Thank you! We’ll be in touch.</p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Nude Bloom Cosmetics</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

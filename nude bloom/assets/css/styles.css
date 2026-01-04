@@ -1,0 +1,149 @@
+:root {
+  --primary: #FFFFFF;   /* white */
+  --accent: #CBB199;    /* nude brown */
+  --text: #333333;
+}
+
+html[data-theme="dark"] {
+  --primary: #1a1a1a;
+  --accent: #8B6B4C;
+  --text: #f0f0f0;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  background: var(--primary);
+  color: var(--text);
+}
+
+/* Navigation bar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--accent);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 2rem;
+}
+
+.btn {
+  background: var(--accent);
+  color: var(--primary);
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: #a67b5b;
+  transform: translateY(-2px);
+}
+
+/* Product grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background: var(--accent);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--text);
+}
+
+/* Contact form */
+form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: var(--accent);
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+}
+
+.success {
+  color: green;
+  margin-top: 1rem;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--accent);
+  margin-top: 2rem;
+}
